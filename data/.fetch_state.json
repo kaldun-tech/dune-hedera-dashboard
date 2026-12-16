@@ -1,7 +1,7 @@
 {
   "interrupted_range": [
-    "2026-12-14T00:00:00",
-    "2026-12-15T23:59:59.999999"
+    "2026-12-15T00:00:00",
+    "2026-12-16T23:59:59.999999"
   ],
-  "next_link": "/api/v1/transactions?timestamp=lte:1797379199.999999999&timestamp=gt:1797286871.446544104&limit=100&order=asc"
+  "next_link": "/api/v1/transactions?timestamp=lte:1797465599.999999999&timestamp=gt:1797314021.337860377&limit=100&order=asc"
 }
